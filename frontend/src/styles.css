@@ -1,0 +1,57 @@
+:root{--ink:#1e1b3a;--paper:#f4f2fa;--gold:#f2b632;--rose:#d94a6a;--line:#d9d5ea;--white:#fff;--green:#1d7a4d}
+*{box-sizing:border-box}
+body{margin:0;font-family:'DM Sans',system-ui,sans-serif;background:var(--paper);color:var(--ink);line-height:1.55}
+h1,h2,h3,.brand{font-family:'Bricolage Grotesque','DM Sans',sans-serif;line-height:1.15;margin:0}
+a{color:inherit}
+:focus-visible{outline:3px solid var(--gold);outline-offset:2px}
+.nav{display:flex;justify-content:space-between;align-items:center;gap:12px;flex-wrap:wrap;padding:14px 5vw;background:var(--ink);color:var(--white)}
+.brand{font-size:1.5rem;font-weight:800;text-decoration:none;color:var(--gold)}
+.nav nav{display:flex;align-items:center;gap:16px;flex-wrap:wrap}
+.nav nav a{text-decoration:none;font-weight:500}
+.nav nav a.active{border-bottom:2px solid var(--gold)}
+.btn{display:inline-block;border:0;border-radius:8px;padding:10px 18px;font:700 .95rem 'DM Sans',sans-serif;cursor:pointer;text-decoration:none;text-align:center}
+.btn:disabled{opacity:.6;cursor:wait}
+.btn.gold{background:var(--gold);color:var(--ink)}
+.btn.ink{background:var(--ink);color:var(--white)}
+.btn.ghost{background:transparent;color:var(--white);border:1.5px solid var(--white)}
+.btn.ghost.dark{color:var(--ink);border-color:var(--ink)}
+.btn.danger{background:var(--rose);color:var(--white)}
+.btn.wide{width:100%}
+.hero{background:var(--ink);color:var(--white);padding:56px 5vw 44px;text-align:left}
+.hero h1{font-size:clamp(2rem,5.5vw,3.6rem);font-weight:800;max-width:16em}
+.hero p{max-width:34em;margin:14px 0 22px;color:#d8d4f0}
+.search{width:100%;max-width:440px;padding:13px 16px;border-radius:8px;border:0;font:1rem 'DM Sans',sans-serif}
+.pills{display:flex;gap:10px;flex-wrap:wrap;margin-top:18px}
+.pill{border:1.5px solid #6c68a0;background:transparent;color:var(--white);padding:8px 16px;border-radius:99px;font:500 .95rem 'DM Sans',sans-serif;cursor:pointer}
+.pill.on{background:var(--gold);border-color:var(--gold);color:var(--ink);font-weight:700}
+.wrap{padding:32px 5vw;max-width:1200px;margin:0 auto}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px}
+.card{background:var(--white);border-radius:14px;overflow:hidden;border:1px solid var(--line);display:flex;flex-direction:column}
+.card img,.noimg{width:100%;height:190px;object-fit:cover;background:var(--line)}
+.noimg{display:flex;align-items:center;justify-content:center;font:800 3rem 'Bricolage Grotesque',sans-serif;color:var(--ink)}
+.card .body{padding:16px;display:flex;flex-direction:column;gap:6px;flex:1}
+.card .body p{margin:0}
+.card .row{margin-top:auto;padding-top:10px}
+.card h3{font-size:1.25rem}
+.tag{align-self:flex-start;background:var(--gold);color:var(--ink);font-size:.8rem;font-weight:700;padding:2px 10px;border-radius:99px}
+.sub{color:#5d5981;font-size:.9rem}
+.link{font-weight:700;color:var(--rose)}
+.row{display:flex;justify-content:space-between;align-items:center;gap:10px;flex-wrap:wrap}
+.muted{color:#5d5981}.center{text-align:center}.pad{padding:40px}
+.panel{background:var(--white);border:1px solid var(--line);border-radius:14px;padding:24px;display:flex;flex-direction:column;gap:14px}
+.panel.narrow{max-width:420px;margin:40px auto}
+.panel h2,.modal h2{font-size:1.4rem}
+label{display:flex;flex-direction:column;gap:5px;font-weight:700;font-size:.9rem}
+input,select,textarea{padding:10px 12px;border:1.5px solid var(--line);border-radius:8px;font:1rem 'DM Sans',sans-serif;color:var(--ink);background:var(--white)}
+.two{display:grid;grid-template-columns:1fr 1fr;gap:24px;align-items:start}
+.inq{border-top:1px solid var(--line);padding-top:12px}
+.inq p{margin:6px 0}
+.msg{margin:0;padding:10px 12px;border-radius:8px;font-weight:500}
+.msg.ok{background:#dff3e8;color:var(--green)}
+.msg.err{background:#fde3e8;color:#a3213f}
+.overlay{position:fixed;inset:0;background:rgba(30,27,58,.65);display:flex;align-items:center;justify-content:center;padding:16px;z-index:50}
+.modal{background:var(--white);border-radius:14px;padding:24px;width:100%;max-width:440px;max-height:92vh;overflow:auto;display:flex;flex-direction:column;gap:12px}
+.modal p{margin:0}
+.foot{text-align:center;padding:28px;color:#5d5981}
+@media(max-width:800px){.two{grid-template-columns:1fr}}
+@media(prefers-reduced-motion:reduce){*{transition:none!important;animation:none!important}}
